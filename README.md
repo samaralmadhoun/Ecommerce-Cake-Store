@@ -11,4 +11,4 @@ HTML5 / CSS3 (Tailwind CSS)
 JavaScript (ES6+)
 React.js
 
-Live demo: sweetdelight-bakery.netlify.app
+Live-demo: sweetdelight-bakery.netlify.app
